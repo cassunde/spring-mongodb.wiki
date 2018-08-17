@@ -1,3 +1,5 @@
 Mattheus Cassundé
 
-Developer Software
+Software Developer
+
+[mcassunde](http://mcassunde.wordpress.com)
